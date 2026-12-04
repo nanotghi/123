@@ -1,0 +1,13 @@
+name: SharedDeath
+version: ${project.version}
+main: com.example.shareddeath.SharedDeath
+api-version: "1.21"
+description: 한 명이 죽으면 모두 같이 죽는 플러그인
+commands:
+  shareddeath:
+    description: 연대 사망 켜기/끄기
+    usage: /shareddeath <on|off>
+    permission: shareddeath.admin
+permissions:
+  shareddeath.admin:
+    default: op
